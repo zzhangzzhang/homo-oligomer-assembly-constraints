@@ -13,6 +13,14 @@ The installed ColabDesign commit implements:
 - replacement of sequence-paired outer products with independently averaged
   outer products where the mask is zero.
 
+## Interactive notebook
+
+`notebooks/AF2_query_bias_covariance_masking.ipynb` adapts the pinned
+ColabDesign prediction notebook for public interactive use. It exposes query
+bias as a checkbox and optionally accepts a user-uploaded, full-length
+covariance mask. See `notebooks/README.md` for the matrix format, validation,
+mask semantics, and saved provenance metadata.
+
 ## Other implementation
 
 `scripts/inference/_af2_multimer_common.py` is the implementation of:
